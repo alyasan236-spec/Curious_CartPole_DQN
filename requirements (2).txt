@@ -1,0 +1,9 @@
+# Libraries used in Curious_CartPole_DQN.ipynb
+# Install with:  pip install -r requirements.txt
+
+gymnasium[classic-control]   # CartPole-v1 environment (also installs pygame for rendering)
+torch                        # neural network (DQN)
+numpy
+matplotlib                   # plots
+pillow                       # saving the GIF of the trained agent
+jupyter                      # to run the notebook (includes IPython)
